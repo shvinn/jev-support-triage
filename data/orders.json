@@ -1,0 +1,712 @@
+{
+  "customers": [
+    {
+      "id": "C001",
+      "name": "Maya Okafor"
+    },
+    {
+      "id": "C002",
+      "name": "Daniel Reyes"
+    },
+    {
+      "id": "C003",
+      "name": "Priya Nair"
+    },
+    {
+      "id": "C004",
+      "name": "Tom Becker"
+    },
+    {
+      "id": "C005",
+      "name": "Aisha Rahman"
+    },
+    {
+      "id": "C006",
+      "name": "Lucas Moreau"
+    },
+    {
+      "id": "C007",
+      "name": "Hannah Kim"
+    },
+    {
+      "id": "C008",
+      "name": "Omar Haddad"
+    },
+    {
+      "id": "C009",
+      "name": "Grace Liu"
+    },
+    {
+      "id": "C010",
+      "name": "Ben Carter"
+    },
+    {
+      "id": "C011",
+      "name": "Sofia Rossi"
+    },
+    {
+      "id": "C012",
+      "name": "Kenji Watanabe"
+    },
+    {
+      "id": "C013",
+      "name": "Chloe Martin"
+    },
+    {
+      "id": "C014",
+      "name": "Ivan Petrov"
+    },
+    {
+      "id": "C015",
+      "name": "Zara Ahmed"
+    },
+    {
+      "id": "C016",
+      "name": "Noah Fischer"
+    },
+    {
+      "id": "C017",
+      "name": "Elena Garcia"
+    },
+    {
+      "id": "C018",
+      "name": "Samuel Osei"
+    },
+    {
+      "id": "C019",
+      "name": "Mia Johansson"
+    },
+    {
+      "id": "C020",
+      "name": "Arjun Mehta"
+    },
+    {
+      "id": "C021",
+      "name": "Laura Bianchi"
+    },
+    {
+      "id": "C022",
+      "name": "Felix Wagner"
+    },
+    {
+      "id": "C023",
+      "name": "Nadia Costa"
+    },
+    {
+      "id": "C024",
+      "name": "Leo Dubois"
+    },
+    {
+      "id": "C025",
+      "name": "Ruth Mensah"
+    },
+    {
+      "id": "C026",
+      "name": "Ethan Brooks"
+    }
+  ],
+  "orders": [
+    {
+      "id": "F4702",
+      "customer_id": "C022",
+      "restaurant": "Pho House",
+      "items": [
+        {
+          "name": "Beef pho",
+          "price": 12.4
+        },
+        {
+          "name": "Spring rolls",
+          "price": 6.2
+        }
+      ],
+      "total": 18.6,
+      "placed_at": "2026-10-02T19:10:00",
+      "promised_at": "2026-10-02T19:45:00",
+      "delivered_at": "2026-10-02T19:48:00",
+      "status": "delivered",
+      "refunds": [
+        {
+          "date": "2026-10-02",
+          "amount": 6.2
+        }
+      ]
+    },
+    {
+      "id": "F4980",
+      "customer_id": "C010",
+      "restaurant": "Smash Stack Burgers",
+      "items": [
+        {
+          "name": "Bacon burger",
+          "price": 9.4
+        },
+        {
+          "name": "Onion rings",
+          "price": 3.6
+        }
+      ],
+      "total": 13.0,
+      "placed_at": "2026-11-14T19:10:00",
+      "promised_at": "2026-11-14T19:45:00",
+      "delivered_at": "2026-11-14T19:48:00",
+      "status": "delivered",
+      "refunds": [
+        {
+          "date": "2026-11-14",
+          "amount": 9.4
+        }
+      ]
+    },
+    {
+      "id": "F5011",
+      "customer_id": "C010",
+      "restaurant": "Smash Stack Burgers",
+      "items": [
+        {
+          "name": "Chicken burger",
+          "price": 12.1
+        },
+        {
+          "name": "Cola",
+          "price": 3.1
+        }
+      ],
+      "total": 15.2,
+      "placed_at": "2026-11-27T19:10:00",
+      "promised_at": "2026-11-27T19:45:00",
+      "delivered_at": "2026-11-27T19:48:00",
+      "status": "delivered",
+      "refunds": [
+        {
+          "date": "2026-11-27",
+          "amount": 12.1
+        }
+      ]
+    },
+    {
+      "id": "F5101",
+      "customer_id": "C001",
+      "restaurant": "Golden Wok",
+      "items": [
+        {
+          "name": "Kung pao chicken",
+          "price": 14.9
+        },
+        {
+          "name": "Egg fried rice",
+          "price": 6.5
+        },
+        {
+          "name": "Spring rolls",
+          "price": 5.2
+        }
+      ],
+      "total": 26.6,
+      "placed_at": "2026-12-05T17:52:00",
+      "promised_at": "2026-12-05T18:27:00",
+      "delivered_at": "2026-12-05T18:32:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5102",
+      "customer_id": "C002",
+      "restaurant": "Smash Stack Burgers",
+      "items": [
+        {
+          "name": "Double smash burger",
+          "price": 13.9
+        },
+        {
+          "name": "Fries",
+          "price": 4.6
+        },
+        {
+          "name": "Cola",
+          "price": 3.1
+        }
+      ],
+      "total": 21.6,
+      "placed_at": "2026-12-05T17:40:00",
+      "promised_at": "2026-12-05T18:10:00",
+      "delivered_at": "2026-12-05T18:21:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5103",
+      "customer_id": "C003",
+      "restaurant": "Bella Napoli",
+      "items": [
+        {
+          "name": "Margherita pizza",
+          "price": 12.0
+        },
+        {
+          "name": "Tiramisu",
+          "price": 6.4
+        }
+      ],
+      "total": 18.4,
+      "placed_at": "2026-12-05T17:35:00",
+      "promised_at": "2026-12-05T18:10:00",
+      "delivered_at": "2026-12-05T18:08:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5104",
+      "customer_id": "C004",
+      "restaurant": "Pho House",
+      "items": [
+        {
+          "name": "Beef pho",
+          "price": 13.2
+        },
+        {
+          "name": "Summer rolls",
+          "price": 6.8
+        }
+      ],
+      "total": 20.0,
+      "placed_at": "2026-12-05T17:58:00",
+      "promised_at": "2026-12-05T18:28:00",
+      "delivered_at": "2026-12-05T18:32:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5105",
+      "customer_id": "C005",
+      "restaurant": "Smash Stack Burgers",
+      "items": [
+        {
+          "name": "Chicken burger",
+          "price": 11.4
+        },
+        {
+          "name": "Onion rings",
+          "price": 4.9
+        },
+        {
+          "name": "Milkshake",
+          "price": 5.6
+        }
+      ],
+      "total": 21.9,
+      "placed_at": "2026-12-05T18:05:00",
+      "promised_at": "2026-12-05T18:35:00",
+      "delivered_at": "2026-12-05T18:37:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5106",
+      "customer_id": "C006",
+      "restaurant": "Tandoor Nights",
+      "items": [
+        {
+          "name": "Butter chicken",
+          "price": 15.5
+        },
+        {
+          "name": "Garlic naan",
+          "price": 3.9
+        },
+        {
+          "name": "Pilau rice",
+          "price": 4.2
+        },
+        {
+          "name": "Samosas",
+          "price": 2.4
+        }
+      ],
+      "total": 26.0,
+      "placed_at": "2026-12-05T17:45:00",
+      "promised_at": "2026-12-05T18:25:00",
+      "delivered_at": "2026-12-05T18:29:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5107",
+      "customer_id": "C007",
+      "restaurant": "Green Bowl",
+      "items": [
+        {
+          "name": "Steak bowl",
+          "price": 13.5
+        }
+      ],
+      "total": 13.5,
+      "placed_at": "2026-12-05T18:10:00",
+      "promised_at": "2026-12-05T18:35:00",
+      "delivered_at": "2026-12-05T18:37:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5108",
+      "customer_id": "C008",
+      "restaurant": "Bella Napoli",
+      "items": [
+        {
+          "name": "Pepperoni pizza",
+          "price": 13.8
+        }
+      ],
+      "total": 13.8,
+      "placed_at": "2026-12-05T17:30:00",
+      "promised_at": "2026-12-05T18:00:00",
+      "delivered_at": "2026-12-05T18:50:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5109",
+      "customer_id": "C009",
+      "restaurant": "Golden Wok",
+      "items": [
+        {
+          "name": "Hot and sour soup",
+          "price": 7.9
+        },
+        {
+          "name": "Sweet and sour pork",
+          "price": 12.6
+        },
+        {
+          "name": "Steamed rice",
+          "price": 1.5
+        }
+      ],
+      "total": 22.0,
+      "placed_at": "2026-12-05T18:15:00",
+      "promised_at": "2026-12-05T18:50:00",
+      "delivered_at": "2026-12-05T18:53:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5110",
+      "customer_id": "C010",
+      "restaurant": "Smash Stack Burgers",
+      "items": [
+        {
+          "name": "Cheeseburger",
+          "price": 9.8
+        },
+        {
+          "name": "Fries",
+          "price": 2.2
+        }
+      ],
+      "total": 12.0,
+      "placed_at": "2026-12-05T18:20:00",
+      "promised_at": "2026-12-05T18:50:00",
+      "delivered_at": "2026-12-05T18:52:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5111",
+      "customer_id": "C011",
+      "restaurant": "Tandoor Nights",
+      "items": [
+        {
+          "name": "Lamb rogan josh",
+          "price": 16.9
+        },
+        {
+          "name": "Chicken tikka",
+          "price": 14.5
+        },
+        {
+          "name": "Garlic naan",
+          "price": 3.9
+        },
+        {
+          "name": "Garlic naan",
+          "price": 3.9
+        },
+        {
+          "name": "Pilau rice",
+          "price": 4.2
+        },
+        {
+          "name": "Mango lassi",
+          "price": 3.8
+        },
+        {
+          "name": "Mango lassi",
+          "price": 3.8
+        },
+        {
+          "name": "Samosas",
+          "price": 2.4
+        }
+      ],
+      "total": 53.4,
+      "placed_at": "2026-12-05T18:00:00",
+      "promised_at": "2026-12-05T18:40:00",
+      "delivered_at": "2026-12-05T18:45:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5112",
+      "customer_id": "C012",
+      "restaurant": "Sakura Sushi",
+      "items": [
+        {
+          "name": "Salmon nigiri set",
+          "price": 18.5
+        },
+        {
+          "name": "Miso soup",
+          "price": 3.2
+        },
+        {
+          "name": "Edamame",
+          "price": 4.9
+        }
+      ],
+      "total": 26.6,
+      "placed_at": "2026-12-05T18:05:00",
+      "promised_at": "2026-12-05T18:40:00",
+      "delivered_at": "2026-12-05T18:42:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5113",
+      "customer_id": "C013",
+      "restaurant": "Bella Napoli",
+      "items": [
+        {
+          "name": "Quattro formaggi pizza",
+          "price": 14.2
+        },
+        {
+          "name": "Caesar salad",
+          "price": 8.6
+        },
+        {
+          "name": "Lemonade",
+          "price": 3.3
+        }
+      ],
+      "total": 26.1,
+      "placed_at": "2026-12-05T18:25:00",
+      "promised_at": "2026-12-05T19:00:00",
+      "delivered_at": null,
+      "status": "cancelled"
+    },
+    {
+      "id": "F5114",
+      "customer_id": "C014",
+      "restaurant": "Pho House",
+      "items": [
+        {
+          "name": "Chicken pho",
+          "price": 12.4
+        }
+      ],
+      "total": 12.4,
+      "placed_at": "2026-12-05T17:50:00",
+      "promised_at": "2026-12-05T18:20:00",
+      "delivered_at": "2026-12-05T19:15:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5115",
+      "customer_id": "C015",
+      "restaurant": "Green Bowl",
+      "items": [
+        {
+          "name": "Falafel bowl",
+          "price": 11.9
+        },
+        {
+          "name": "Kombucha",
+          "price": 4.2
+        }
+      ],
+      "total": 16.1,
+      "placed_at": "2026-12-05T18:30:00",
+      "promised_at": "2026-12-05T18:55:00",
+      "delivered_at": "2026-12-05T18:57:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5116",
+      "customer_id": "C016",
+      "restaurant": "Golden Wok",
+      "items": [
+        {
+          "name": "Peanut-free chow mein",
+          "price": 12.8
+        },
+        {
+          "name": "Prawn crackers",
+          "price": 3.4
+        }
+      ],
+      "total": 16.2,
+      "placed_at": "2026-12-05T18:35:00",
+      "promised_at": "2026-12-05T19:10:00",
+      "delivered_at": "2026-12-05T19:13:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5117",
+      "customer_id": "C017",
+      "restaurant": "Sakura Sushi",
+      "items": [
+        {
+          "name": "Dragon roll",
+          "price": 15.6
+        },
+        {
+          "name": "Gyoza",
+          "price": 6.2
+        }
+      ],
+      "total": 21.8,
+      "placed_at": "2026-12-05T18:40:00",
+      "promised_at": "2026-12-05T19:15:00",
+      "delivered_at": "2026-12-05T19:19:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5118",
+      "customer_id": "C018",
+      "restaurant": "Smash Stack Burgers",
+      "items": [
+        {
+          "name": "Veggie burger",
+          "price": 10.9
+        },
+        {
+          "name": "Sweet potato fries",
+          "price": 4.8
+        }
+      ],
+      "total": 15.7,
+      "placed_at": "2026-12-05T18:30:00",
+      "promised_at": "2026-12-05T19:00:00",
+      "delivered_at": "2026-12-05T19:01:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5119",
+      "customer_id": "C019",
+      "restaurant": "Tandoor Nights",
+      "items": [
+        {
+          "name": "Chicken korma",
+          "price": 14.8
+        },
+        {
+          "name": "Plain naan",
+          "price": 3.2
+        }
+      ],
+      "total": 18.0,
+      "placed_at": "2026-12-05T18:45:00",
+      "promised_at": "2026-12-05T19:25:00",
+      "delivered_at": "2026-12-05T19:31:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5120",
+      "customer_id": "C020",
+      "restaurant": "Bella Napoli",
+      "items": [
+        {
+          "name": "Diavola pizza",
+          "price": 13.9
+        },
+        {
+          "name": "Garlic bread",
+          "price": 5.2
+        },
+        {
+          "name": "Cola",
+          "price": 3.1
+        },
+        {
+          "name": "Brownie",
+          "price": 4.8
+        }
+      ],
+      "total": 27.0,
+      "placed_at": "2026-12-05T18:50:00",
+      "promised_at": "2026-12-05T19:25:00",
+      "delivered_at": "2026-12-05T19:28:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5121",
+      "customer_id": "C021",
+      "restaurant": "Green Bowl",
+      "items": [
+        {
+          "name": "Chicken bowl",
+          "price": 12.7
+        }
+      ],
+      "total": 12.7,
+      "placed_at": "2026-12-05T19:00:00",
+      "promised_at": "2026-12-05T19:25:00",
+      "delivered_at": "2026-12-05T19:24:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5122",
+      "customer_id": "C022",
+      "restaurant": "Pho House",
+      "items": [
+        {
+          "name": "Tofu pho",
+          "price": 11.9
+        },
+        {
+          "name": "Thai iced tea",
+          "price": 4.1
+        }
+      ],
+      "total": 16.0,
+      "placed_at": "2026-12-05T19:05:00",
+      "promised_at": "2026-12-05T19:35:00",
+      "delivered_at": "2026-12-05T19:38:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5123",
+      "customer_id": "C023",
+      "restaurant": "Golden Wok",
+      "items": [
+        {
+          "name": "Beef with broccoli",
+          "price": 13.6
+        },
+        {
+          "name": "Egg fried rice",
+          "price": 6.5
+        }
+      ],
+      "total": 20.1,
+      "placed_at": "2026-12-05T18:55:00",
+      "promised_at": "2026-12-05T19:30:00",
+      "delivered_at": "2026-12-05T19:31:00",
+      "status": "delivered"
+    },
+    {
+      "id": "F5124",
+      "customer_id": "C024",
+      "restaurant": "Sakura Sushi",
+      "items": [
+        {
+          "name": "Chirashi bowl",
+          "price": 19.8
+        }
+      ],
+      "total": 19.8,
+      "placed_at": "2026-12-05T19:30:00",
+      "promised_at": "2026-12-05T20:05:00",
+      "delivered_at": "2026-12-05T20:07:00",
+      "status": "delivered"
+    }
+  ]
+}

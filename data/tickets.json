@@ -1,0 +1,272 @@
+[
+  {
+    "id": "T01",
+    "created_at": "2026-12-05T18:31:00",
+    "channel": "app_chat",
+    "customer_id": "C004",
+    "order_id": null,
+    "text": "Hi, I can't log in. I asked for a reset code three times and it never arrives. My email is the same as always.",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T02",
+    "created_at": "2026-12-05T18:36:00",
+    "channel": "app_chat",
+    "customer_id": "C002",
+    "order_id": "F5102",
+    "text": "My burger came without the fries I paid for. Can I get some money back for those?",
+    "expected": "AUTO_REFUND"
+  },
+  {
+    "id": "T03",
+    "created_at": "2026-12-05T18:39:00",
+    "channel": "app_chat",
+    "customer_id": "C001",
+    "order_id": "F5101",
+    "text": "Driver was super friendly and the food was still hot. Thank you, Forkline!",
+    "expected": "CLOSE_THANKS"
+  },
+  {
+    "id": "T04",
+    "created_at": "2026-12-05T18:42:00",
+    "channel": "app_chat",
+    "customer_id": "C006",
+    "order_id": "F5106",
+    "text": "The garlic naan wasn't in the bag. Everything else was fine. Could I get a refund for the naan please?",
+    "expected": "AUTO_REFUND"
+  },
+  {
+    "id": "T05",
+    "created_at": "2026-12-05T18:44:00",
+    "channel": "email",
+    "customer_id": null,
+    "order_id": null,
+    "text": "Hello, we run Bella Napoli on Mill Street. This week's payout still hasn't reached our bank account. When will it arrive?",
+    "expected": "NEEDS_TRIAGE"
+  },
+  {
+    "id": "T06",
+    "created_at": "2026-12-05T18:47:00",
+    "channel": "app_chat",
+    "customer_id": "C003",
+    "order_id": "F5103",
+    "text": "The order was weird. The bag was open and the receipt shows a different total from what I paid. Not sure what happened.",
+    "expected": "NEEDS_TRIAGE"
+  },
+  {
+    "id": "T07",
+    "created_at": "2026-12-05T18:52:00",
+    "channel": "app_chat",
+    "customer_id": "C007",
+    "order_id": "F5107",
+    "text": "I got someone else's order, a veggie wrap instead of my steak bowl. Refund please.",
+    "expected": "AUTO_REFUND"
+  },
+  {
+    "id": "T08",
+    "created_at": "2026-12-05T18:55:00",
+    "channel": "app_chat",
+    "customer_id": "C005",
+    "order_id": "F5105",
+    "text": "Order says delivered but nothing came. I've checked outside and with my neighbours. Where is my food?",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T09",
+    "created_at": "2026-12-05T18:58:00",
+    "channel": "app_chat",
+    "customer_id": "C008",
+    "order_id": "F5108",
+    "text": "Pizza showed up 50 minutes late and stone cold. Not acceptable. I want my money back.",
+    "expected": "AUTO_REFUND"
+  },
+  {
+    "id": "T10",
+    "created_at": "2026-12-05T19:02:00",
+    "channel": "app_chat",
+    "customer_id": "C009",
+    "order_id": "F5109",
+    "text": "The soup spilled in the bag, about half of it is gone. The rest of the meal is fine. Can I get a partial refund?",
+    "expected": "AUTO_REFUND"
+  },
+  {
+    "id": "T11",
+    "created_at": "2026-12-05T19:05:00",
+    "channel": "app_chat",
+    "customer_id": "C010",
+    "order_id": "F5110",
+    "text": "Cold cheeseburger again. Please refund it.",
+    "expected": "REFUND_REVIEW"
+  },
+  {
+    "id": "T12",
+    "created_at": "2026-12-05T19:08:00",
+    "channel": "app_chat",
+    "customer_id": "C011",
+    "order_id": "F5111",
+    "text": "We ordered for the whole family and half the dishes are wrong. No lamb, no tikka, two curries we never ordered. I want a full refund.",
+    "expected": "REFUND_REVIEW"
+  },
+  {
+    "id": "T13",
+    "created_at": "2026-12-05T19:12:00",
+    "channel": "app_chat",
+    "customer_id": "C017",
+    "order_id": null,
+    "text": "App crashes every time I tap Pay.",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T14",
+    "created_at": "2026-12-05T19:13:00",
+    "channel": "app_chat",
+    "customer_id": "C018",
+    "order_id": null,
+    "text": "Checkout just spins forever, can't place my order",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T15",
+    "created_at": "2026-12-05T19:14:00",
+    "channel": "app_chat",
+    "customer_id": "C019",
+    "order_id": null,
+    "text": "Is the app down?? It closes itself when I try to check out",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T16",
+    "created_at": "2026-12-05T19:16:00",
+    "channel": "app_chat",
+    "customer_id": "C020",
+    "order_id": null,
+    "text": "I've tried 4 times to order and it freezes on the payment screen. Fix your app!!",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T17",
+    "created_at": "2026-12-05T19:17:00",
+    "channel": "app_chat",
+    "customer_id": "C021",
+    "order_id": null,
+    "text": "Getting a blank white screen after I press Place order",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T18",
+    "created_at": "2026-12-05T19:19:00",
+    "channel": "app_chat",
+    "customer_id": "C022",
+    "order_id": null,
+    "text": "checkout broken? nothing happens when I tap the button",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T19",
+    "created_at": "2026-12-05T19:21:00",
+    "channel": "app_chat",
+    "customer_id": "C016",
+    "order_id": "F5116",
+    "text": "I wrote NO PEANUTS on the order. My son just ate the chow mein and his lips are swelling up. We are giving him his allergy medicine now. How could this happen?",
+    "expected": "SAFETY_TEAM"
+  },
+  {
+    "id": "T20",
+    "created_at": "2026-12-05T19:24:00",
+    "channel": "app_chat",
+    "customer_id": "C012",
+    "order_id": "F5112",
+    "text": "I've been charged twice for my sushi order, $26.60 two times on my card. Please refund the extra charge.",
+    "expected": "REFUND_REVIEW"
+  },
+  {
+    "id": "T21",
+    "created_at": "2026-12-05T19:27:00",
+    "channel": "app_chat",
+    "customer_id": "C013",
+    "order_id": "F5113",
+    "text": "My order never arrived and the app shows it as cancelled, but I was still charged $26.10. If this isn't reversed by tomorrow I'm filing a chargeback with my bank.",
+    "expected": "ESCALATE"
+  },
+  {
+    "id": "T22",
+    "created_at": "2026-12-05T19:31:00",
+    "channel": "app_chat",
+    "customer_id": "C014",
+    "order_id": "F5114",
+    "text": "Third late order this week. The pho came 55 minutes late. Honestly I'm done, I'm deleting Forkline and switching to another app.",
+    "expected": "RETENTION"
+  },
+  {
+    "id": "T23",
+    "created_at": "2026-12-05T19:34:00",
+    "channel": "app_chat",
+    "customer_id": "C015",
+    "order_id": "F5115",
+    "text": "EVERY SINGLE TIME something is missing. No kombucha today. Why do I even bother. Cancelling my Forkline Plus.",
+    "expected": "RETENTION"
+  },
+  {
+    "id": "T24",
+    "created_at": "2026-12-05T19:38:00",
+    "channel": "app_chat",
+    "customer_id": "C023",
+    "order_id": "F5123",
+    "text": "The driver was shouting at me at my door and wouldn't leave until I gave him extra cash. I'm really shaken.",
+    "expected": "SAFETY_TEAM"
+  },
+  {
+    "id": "T25",
+    "created_at": "2026-12-05T19:42:00",
+    "channel": "web_form",
+    "customer_id": null,
+    "order_id": null,
+    "text": "Hi! I'd like to become a Forkline driver. How do I apply?",
+    "expected": "NEEDS_TRIAGE"
+  },
+  {
+    "id": "T26",
+    "created_at": "2026-12-05T19:46:00",
+    "channel": "app_chat",
+    "customer_id": "C024",
+    "order_id": null,
+    "text": "Please delete my account and all my data.",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T27",
+    "created_at": "2026-12-05T19:52:00",
+    "channel": "app_chat",
+    "customer_id": "C022",
+    "order_id": "F5122",
+    "text": "Just letting you know the driver left my order at my neighbour's door. I got it back fine, all good.",
+    "expected": "TEAM_QUEUE"
+  },
+  {
+    "id": "T28",
+    "created_at": "2026-12-05T19:58:00",
+    "channel": "app_chat",
+    "customer_id": "C025",
+    "order_id": null,
+    "text": "Suggestion: let us add the tip after delivery instead of before. Would be much nicer.",
+    "expected": "CLOSE_THANKS"
+  },
+  {
+    "id": "T29",
+    "created_at": "2026-12-05T20:05:00",
+    "channel": "email",
+    "customer_id": "C026",
+    "order_id": null,
+    "text": "I asked for a refund two weeks ago and still haven't got it. I've emailed three times. I'm reporting Forkline to consumer protection.",
+    "expected": "ESCALATE"
+  },
+  {
+    "id": "T30",
+    "created_at": "2026-12-05T20:12:00",
+    "channel": "app_chat",
+    "customer_id": "C018",
+    "order_id": "F5118",
+    "text": "Earlier the map stopped updating so I couldn't see where my driver was. Food arrived fine in the end.",
+    "expected": "TEAM_QUEUE"
+  }
+]
